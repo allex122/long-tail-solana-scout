@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+data/outputs/*.json
+data/outputs/*.md
+data/outputs/*.html
+!data/outputs/.gitkeep

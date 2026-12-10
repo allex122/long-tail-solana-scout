@@ -98,10 +98,23 @@ COINGECKO_API_KEY=   # optional; free Analyst key (hackathon form)
 | Megafilter, OHLCV, top holders | ❌ | ✅ |
 | Rate limits | ~10–30 calls/min (paced) | 500k calls, 500 RPM |
 
+## Screenshots
+
+Dashboard from the latest enriched run (2026-12-10-1059, Analyst key mode,
+SOL $60): 10 new pools scanned, 0 shortlisted, 0 watch, 10 avoid.
+
+![Scout dashboard — run 2026-12-10-1059](docs/screenshots/dashboard-2026-12-10-1059.png)
+
+A grounded memo for a token that passed the screen — Pebble / SOL,
+SHORTLIST, risk 20/100, from the keyless run the same day (2026-12-10 11:04 UTC).
+Every signal, point and source endpoint is listed.
+
+![Scout memo — Pebble / SOL, SHORTLIST](docs/screenshots/memo-pebble-shortlist.png)
+
 ## Submission
 
 - Public repo: this repo.
-- Demo video: ≤3 min (YouTube/Loom/X) — to be recorded before submission.
+- Demo video: 2:26, uploaded Unlisted to YouTube (Motivatio360) — add the link here before submission.
 - Screenshots: in `docs/screenshots/` (dashboard + a memo).
 
 ## Disclaimer

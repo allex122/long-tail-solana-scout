@@ -8,7 +8,8 @@ due-diligence memo per token plus a daily brief. It runs on its own — scan,
 score, write, repeat — and every number in every memo traces back to the
 CoinGecko endpoint it came from. No invented data, ever.
 
-- **Live demo / dashboard:** `data/outputs/dashboard.html` (rebuilt every run)
+- **Live demo / dashboard:** https://long-tail-solana-scout-allex122s-projects.vercel.app
+  (rebuilt every run; local copy in `data/outputs/dashboard.html`)
 - **Track:** AI Agents — CoinGecko Long Tail (Superteam Earn)
 - **Build window:** 1–15 Dec 2026 · **Submissions close 15 Dec 2026, 23:59 UTC**
   (16 Dec 05:59 Dhaka) · **Results 22 Dec 2026**

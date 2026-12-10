@@ -114,7 +114,7 @@ Every signal, point and source endpoint is listed.
 ## Submission
 
 - Public repo: this repo.
-- Demo video: 2:26, uploaded Unlisted to YouTube (Motivatio360) — add the link here before submission.
+- Demo video: 2:26, uploaded Unlisted to YouTube (Motivatio360) — https://youtu.be/gVKxR7BL2OU
 - Screenshots: in `docs/screenshots/` (dashboard + a memo).
 
 ## Disclaimer

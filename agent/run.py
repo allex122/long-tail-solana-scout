@@ -146,14 +146,42 @@ def write_outputs(ranked, sol, failures, client):
     return stamp, memos
 
 
+def _load_dotenv():
+    """Load COINGECKO_API_KEY from the project .env (stdlib only).
+
+    The agent reads the key from the process env; without this, a key
+    saved in .env is silently ignored and every run stays keyless.
+    Existing env vars win over .env values.
+    """
+    dotenv = os.path.join(BASE_DIR, ".env")
+    try:
+        with open(dotenv) as fh:
+            for line in fh:
+                line = line.strip()
+                if not line or line.startswith("#") or "=" not in line:
+                    continue
+                key, _, value = line.partition("=")
+                key = key.strip()
+                value = value.strip().strip("\"'")
+                if key and value and key not in os.environ:
+                    os.environ[key] = value
+    except FileNotFoundError:
+        pass
+
+
 def main():
     ap = argparse.ArgumentParser(description="Solana Long-Tail Scout agent")
     ap.add_argument("--once", action="store_true", help="run one scan now")
     ap.add_argument("--loop", action="store_true", help="scan repeatedly")
     ap.add_argument("--interval", type=int, default=3600, help="loop seconds")
     ap.add_argument("--limit", type=int, default=25, help="pools per scan")
+    ap.add_argument("--keyless", action="store_true",
+                    help="ignore .env key, use the public API "
+                         "(needed where pro-api.coingecko.com is blocked)")
     args = ap.parse_args()
 
+    if not args.keyless:
+        _load_dotenv()
     client = CoinGecko()
     print(f"Scout starting — mode: {'Analyst key' if client.has_key else 'keyless'}")
 

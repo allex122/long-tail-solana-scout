@@ -39,8 +39,10 @@ cd long-tail-solana-scout
 cp .env.example .env   # optional — only needed for the Analyst key
 # Python 3.11+, standard library only, no dependencies to install.
 
-python -m agent.run --once              # one scan now
+python -m agent.run --once              # one scan now (loads key from .env)
 python -m agent.run --once --limit 10   # scan 10 pools
+python -m agent.run --once --keyless     # public API only (use on this VM:
+                                        # pro-api.coingecko.com returns 403 here)
 python -m agent.run --loop --interval 3600   # scan every hour
 python -m unittest discover -s tests -v  # tests (no network)
 ```
